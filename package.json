@@ -19,7 +19,7 @@
     "dompurify": "^3.4.16",
     "express": "^4.22.3",
     "ipaddr.js": "^2.5.0",
-    "jsdom": "^26.1.0",
+    "jsdom": "^31.3.0",
     "marked": "^16.4.2",
     "playwright": "^1.63.0",
     "turndown": "^7.2.4",
